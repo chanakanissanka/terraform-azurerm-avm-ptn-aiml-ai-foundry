@@ -1,0 +1,6 @@
+# Copy this file to backend.hcl and fill in real values for local runs.
+# backend.hcl is gitignored. CI uses GitHub variables instead.
+resource_group_name  = "<rg-with-backend-storage>"
+storage_account_name = "<sa-name-globally-unique>"
+container_name       = "tfstate"
+key                  = "examples/basic.tfstate"
